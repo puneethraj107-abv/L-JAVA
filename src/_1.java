@@ -18,3 +18,4 @@ public class _1 {
         boolean bool = false;
     }
 }
+
